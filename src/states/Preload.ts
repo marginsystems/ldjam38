@@ -20,7 +20,7 @@ export default class Preload extends Phaser.State {
 
         this.load.audio('music/intro', 'assets/sounds/musique_intro.mp3');
 
-        this.load.bitmapFont('carrier-command', 'assets/fonts/carrier_command.png', 'assets/fonts/carrier_command.xml');
+        this.load.bitmapFont('carrier-command', 'assets/fonts/press_start_2p.png', 'assets/fonts/press_start_2p.xml');
 
         Speaker.loadAssets(this);
         Monitor.loadAssets(this);

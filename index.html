@@ -3,8 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <title>POD2000</title>
-    <link href="https://fonts.googleapis.com/css?family=VT323" rel="stylesheet">
     <style>
+        @font-face {
+            font-family: "VT323";
+            src: url("assets/fonts/VT323-Regular.ttf") format("truetype");
+        }
         html {
             cursor: none;
         }
@@ -120,7 +123,7 @@
 <div class="app">
     <div id="gameDiv"></div>
 </div>
-<script type="text/javascript" src="lib/phaser.js"></script>
+<script type="text/javascript" src="lib/phaser.min.js"></script>
 <script type="text/javascript" src="build/bundle.js"></script>
 </body>
 </html>
